@@ -1,6 +1,6 @@
 cask "watchfire" do
-  version "11.0.0"
-  sha256 "e59b215a7a6dd277fc7d7203ec33e5c4bb31a471c9f39e35bf83b336813acf76"
+  version "11.1.0"
+  sha256 "d819c1ac9a057fb09e1b9be9608eaa3fe8a2b4511e88c18a197c1bfc3fbe253d"
 
   url "https://github.com/watchfire-io/watchfire/releases/download/v#{version}/Watchfire-#{version}-universal.dmg"
   name "Watchfire"
