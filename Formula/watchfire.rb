@@ -1,8 +1,8 @@
 class Watchfire < Formula
   desc "Orchestrator for AI coding agents (CLI & daemon)"
   homepage "https://github.com/watchfire-io/watchfire"
-  url "https://github.com/watchfire-io/watchfire/archive/refs/tags/v12.0.1.tar.gz"
-  sha256 "49885b92cd90a8081766d014edbf7e22cdb3027afb1d30217cff820430fa6f7a"
+  url "https://github.com/watchfire-io/watchfire/archive/refs/tags/v12.0.0.tar.gz"
+  sha256 "d61a4d375e0d6ebe697b05d22f1c75c028e9f286daf934020104dad11ed7b4c2"
   license "UNLICENSED"
 
   depends_on "go" => :build
